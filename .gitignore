@@ -2,10 +2,6 @@
 aml_hyperion
 *.zip
 
-# Unrelated local folders
-aml_ble_mic_fix/
-km6_tuning/
-
 # Python / OS artifacts
 __pycache__/
 *.pyc
